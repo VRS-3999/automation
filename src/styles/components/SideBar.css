@@ -1,0 +1,33 @@
+.sideBarLogo {
+    width: 24px;
+    height: 24px;
+    background-color: black;
+    /* or any visible color */
+    mask-image: url('../../assets/all-in-one-logo.png');
+    mask-size: 441px 402px;
+    mask-repeat: no-repeat;
+    -webkit-mask-image: url('../../assets/all-in-one-logo.png');
+    /* for Safari */
+    -webkit-mask-size: 441px 402px;
+    -webkit-mask-repeat: no-repeat;
+}
+
+.accountOverviewLogo {
+    mask-position: -175px -221px;
+    -webkit-mask-position: -175px -221px;
+}
+
+.audienceLogo {
+    mask-position: -275px -246px;
+    -webkit-mask-position: -275px -246px;
+}
+
+.notificationsLogo {
+    mask-position: -375px -221px;
+    -webkit-mask-position: -375px -221px;
+}
+
+.CompanyLogo {
+    width: 28px;
+    height: 28px;
+}

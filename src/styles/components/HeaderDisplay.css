@@ -1,0 +1,115 @@
+.ant-layout-header {
+    background: inherit;
+    padding: 0px 0px 0px 0px !important;
+    height: fit-content;
+}
+
+.headerContainerGlobal {
+    position: relative;
+    line-height: 1.28;
+    font-size: 12px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #FAF1F1, #F1F4F7);
+    margin-top: -20px;
+    padding: 10px;
+    margin-left: -20px;
+    margin-right: -20px;
+}
+
+.headerTitleGlobal {
+    font-weight: 700;
+    font-size: 1.125rem !important;
+    color: #1c2b33;
+}
+
+.updatedTimeGlobal {
+    font-weight: 400;
+    line-height: 1.42858 !important;
+    color: #1c2b33;
+    font-size: .875rem !important;
+}
+
+.refreshBtnHeaderGlobal {
+    width: 16px;
+    height: 16px;
+    mask-image: url("../../assets/all-in-one-logo.png");
+    mask-size: 441px 402px;
+    mask-position: -293px -317px;
+    background-color: black;
+}
+
+.refreshBtnContainerGlobal {
+    vertical-align: middle;
+    display: inline-flex;
+    margin-left: 8px;
+    line-height: 1.28;
+    padding: 8px;
+    border-radius: 4px;
+    padding-right: 12px;
+    padding-left: 12px;
+    align-items: center;
+    cursor: pointer;
+    border: 0.7px solid #8e8b8b;
+}
+
+.marginLeft8 {
+    margin-left: 8px;
+}
+.draftBtnContainerGlobal {
+    vertical-align: middle;
+    display: inline-flex;
+    line-height: 1.28;
+    padding: 8px;
+    border-radius: 4px;
+    padding-right: 12px;
+    padding-left: 12px;
+    align-items: center;
+    cursor: pointer;
+    border: 0.7px solid #8e8b8b;
+}
+
+.draftBtnHeaderGlobal {
+    width: 16px;
+    height: 16px;
+    mask-image: url("../../assets/all-in-one-logo.png");
+    background-color: black;
+    mask-size: 441px 402px;
+    mask-position: -120px -372px;
+}
+
+.draftTitleHeaderGlobal {
+    text-overflow: ellipsis;
+    font-weight: 500;
+    word-wrap: normal;
+    margin-left: 5px;
+}
+
+.reviewPublishContainerGlobal {
+    vertical-align: middle;
+    display: inline-flex;
+    margin-left: 8px;
+    line-height: 1.28;
+    padding: 8px;
+    border-radius: 4px;
+    padding-right: 12px;
+    padding-left: 12px;
+    align-items: center;
+    cursor: pointer;
+    border: 0.7px solid #8e8b8b;
+    text-overflow: ellipsis;
+    font-weight: 500;
+    word-wrap: normal;
+    background-color: #0a78be;
+    color: white;
+}
+
+.headerRightFlexAlign {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 600px;
+}

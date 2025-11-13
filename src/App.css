@@ -1,38 +1,41 @@
-.App {
-  text-align: center;
+:root {
+  --fds-white: #ffffff;
+  --primary-text: rgb(8,8,9);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Global Antd Designs */
+.ant-layout-sider-trigger {
+  display: none !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.ant-layout-content {
+  background: linear-gradient(to top, hsl(214, 84%, 85%), hsla(350, 93%, 84%, 0.2)) !important;
+  padding: 10px 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.ant-table-cell-fix-left {
+  border-radius: 0px !important;
+  border-left: 0px !important;
 }
 
-.App-link {
-  color: #61dafb;
+.ant-table-column-has-sorters {
+  border-radius: 0px !important;
+  border-left: 0px !important;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.body{
+  overflow: hidden;
+}
+
+.dividerForm {
+  height: 0;
+  border-bottom-style: solid;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  border-color: #cbd2d9;
+  background: #dadde1;
+  border-width: 0.01rem;
+  color: #dadde1;
+  line-height: 1.28;
+  width: 100%;
 }
