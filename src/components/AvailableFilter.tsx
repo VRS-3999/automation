@@ -10,7 +10,11 @@ const onSearch = (e: React.KeyboardEvent<HTMLInputElement>) => {
       // perform search logic here
     }
   };
-const AvailableFilter = () => {
+
+interface AvailableFilterProps {
+    onChangeTable: (value: string) => void;
+}
+const AvailableFilter = ({ onChangeTable }: AvailableFilterProps) => {
     return (
         <div>
             <div className="availableFilterContainer">
@@ -51,9 +55,9 @@ const AvailableFilter = () => {
                 />
             </div>
             <div className="availableCampaignTabsContainer">
-                <div className="tabContainer"><div className="adsTab" /><div className="tabTitle activeFilterTitle">Servers</div></div>
-                <div className="tabContainer"><div className="campaignTab" /><div className="tabTitle">centers</div></div>
-                <div className="tabContainer"><div className="adSetsTab" /><div className="tabTitle">Environments</div></div>
+                <div className="tabContainer" onClick={() => onChangeTable("campaign")}><div className="adSetsTab" /><div className="tabTitle">Environments</div></div>
+                <div className="tabContainer" onClick={() => onChangeTable("vcenter")}><div className="campaignTab" /><div className="tabTitle">vCenters</div></div>
+                <div className="tabContainer" onClick={() => onChangeTable("server")}><div className="adsTab" /><div className="tabTitle activeFilterTitle">Servers</div></div>
             </div>
         </div>
     );

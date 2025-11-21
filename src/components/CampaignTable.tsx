@@ -13,11 +13,14 @@ const CampaignTable = () => {
         {
             key: '1',
             offOn: true,
-            server: 'Server A',
-            delivery: 'Active',
-            cpuInformation: '4vCPU',
-            Status: 'Working',
-            runTime: '1hr 40mins',
+            env_nm: 'DUMMY_SDC2_E1E2_AZ1_01',
+            env_lvl_cd: 'E1',
+            avail_zone_cd: 'AZ1',
+            vc_nm: 'sddc2llinfvs01.dummy.dummy.com',
+            archt_cd: 'standalone',
+            last_updated_ts: 'Wed, 06 Aug 2025 11:06:09 GMT',
+            os_nm: 'esxi',
+            os_ver_no: '8.0u3',
         },
     ];
 
@@ -67,8 +70,8 @@ const CampaignTable = () => {
         {
             title: (
                 <span>
-                    Server{" "}
-                    {sortInfo.columnKey === "server" ? (
+                    Environment Name{" "}
+                    {sortInfo.columnKey === "env_nm" ? (
                         sortInfo.order === "ascend" ? <ArrowUpOutlined /> : <ArrowDownOutlined />
                     ) : (
                         <>
@@ -78,30 +81,18 @@ const CampaignTable = () => {
                     )}
                 </span>
             ),
-            dataIndex: 'server',
-            key: 'server',
+            dataIndex: 'env_nm',
+            key: 'env_nm',
             fixed: 'left' as const,
             width: 300,
-            sorter: (a, b) => a.server.localeCompare(b.server),
-            sortOrder: sortInfo.columnKey === "server" ? sortInfo.order : null,
-            render: (record) => (
-                <div className="campaignName">
-                    <div className="campaignNameTitle">{record} <div className="pencilEdit"></div></div>
-                    <div className="campaignNameOptions">
-                        <div className="campaignNameOption"><div className="viewChart"></div>View charts</div>
-                        <div className="campaignNameOption"><div className="pencilEdit"></div>Edit</div>
-                        <div className="campaignNameOption"><div className="duplicateIcon"></div>Duplicate</div>
-                        <div className="campaignNameOption"><div className="compareIcon"></div></div>
-                        <div className="campaignNameOption"><div className="threeDots"></div></div>
-                    </div>
-                </div>
-            )
+            sorter: (a, b) => a.env_nm.localeCompare(b.env_nm),
+            sortOrder: sortInfo.columnKey === "env_nm" ? sortInfo.order : null,
         },
         {
             title: (
                 <span>
-                    Delivery{" "}
-                    {sortInfo.columnKey === "delivery" ? (
+                    Environment Type{" "}
+                    {sortInfo.columnKey === "env_lvl_cd" ? (
                         sortInfo.order === "ascend" ? <ArrowUpOutlined /> : <ArrowDownOutlined />
                     ) : (
                         <>
@@ -111,57 +102,53 @@ const CampaignTable = () => {
                     )}
                 </span>
             ),
-            dataIndex: 'delivery',
-            key: 'delivery',
+            dataIndex: 'env_lvl_cd',
+            key: 'env_lvl_cd',
             width: 200,
             sorter: (a, b) => a.delivery.localeCompare(b.delivery),
-            sortOrder: sortInfo.columnKey === "delivery" ? sortInfo.order : null,
+            sortOrder: sortInfo.columnKey === "env_lvl_cd" ? sortInfo.order : null,
             render: (record) => (
                 <div className="deliveryTextContainer"><span className={record === "Active" ? "activeGreenDot" : (record === "Off" ? "" : "draftGreenDot")} />{record}</div>
             )
         },
         {
-            title: 'CPU Information',
-            dataIndex: 'cpuInformation',
-            key: 'cpuInformation',
+            title: 'Availability Zone',
+            dataIndex: 'avail_zone_cd',
+            key: 'avail_zone_cd',
             width: 200,
-            render: (record) => (
-                <div className="rowRevereseContainer">{record}</div>
-            )
+            // render: (record) => (
+            //     <div className="rowRevereseContainer">{record}</div>
+            // )
         },
         {
-            title: 'Run Time',
-            dataIndex: 'runTime',
-            key: 'runTime',
+            title: 'vCenter',
+            dataIndex: 'vc_nm',
+            key: 'vc_nm',
             width: 200,
         },
         {
-            title: (
-                <span>
-                    Status{" "}
-                    {sortInfo.columnKey === "Status" ? (
-                        sortInfo.order === "ascend" ? <ArrowUpOutlined /> : <ArrowDownOutlined />
-                    ) : (
-                        <>
-                            <ArrowUpOutlined />
-                            <ArrowDownOutlined />
-                        </>
-                    )}
-                </span>
-            ),
-            dataIndex: 'Status',
-            key: 'Status',
+            title: 'Architecture',
+            dataIndex: 'archt_cd',
+            key: 'archt_cd',
             width: 200,
-            sorter: (a, b) => Number(a.Status) - Number(b.Status),
-            sortOrder: sortInfo.columnKey === "Status" ? sortInfo.order : null,
-            render: (record) => (
-                <div className="rowRevereseContainer">
-                    <div className="rightAlignedText">
-                        <div>{record}</div>
-                        <div className="helpTextHighlight">Information about Server Status</div>
-                    </div>
-                </div>
-            )
+        },
+        {
+            title: 'Last Updated',
+            dataIndex: 'last_updated_ts',
+            key: 'last_updated_ts',
+            width: 200,
+        },
+        {
+            title: 'OS Name',
+            dataIndex: 'os_nm',
+            key: 'os_nm',
+            width: 200,
+        },
+        {
+            title: 'OS Version',
+            dataIndex: 'os_ver_no',
+            key: 'os_ver_no',
+            width: 200,
         },
     ];
 
